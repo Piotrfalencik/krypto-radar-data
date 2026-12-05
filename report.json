@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-04T23:00:09.548286+00:00",
+  "generated_utc": "2026-12-05T07:00:06.614524+00:00",
   "version": "6.2",
   "warnings": [
     "Historia BCH krótsza niż 2 lata; model 30d wymaga dłuższej próby",
@@ -12,7 +12,7 @@
       "gap_hours_detected": 10,
       "gap_hours_in_recent_48h_before_repair": 1,
       "gap_definition": "Brakujące godziny między pierwszą i ostatnią zapisaną świecą",
-      "candles_stored": 12247
+      "candles_stored": 12255
     },
     "BTC-USD": {
       "downloaded": 53,
@@ -20,12 +20,12 @@
       "gap_hours_detected": 10,
       "gap_hours_in_recent_48h_before_repair": 1,
       "gap_definition": "Brakujące godziny między pierwszą i ostatnią zapisaną świecą",
-      "candles_stored": 12247
+      "candles_stored": 12255
     },
     "kraken": {
-      "spot_usd": 175.11,
-      "retrieved_utc": "2026-12-04T23:00:10.668534+00:00",
-      "vs_last_coinbase_close_pct": 0.12
+      "spot_usd": 168.59,
+      "retrieved_utc": "2026-12-05T07:00:07.719188+00:00",
+      "vs_last_coinbase_close_pct": 0.01
     }
   },
   "predictions": {
@@ -34,60 +34,60 @@
       "method": "V6: probabilistyczne modele warunkowe, chronologiczne 60/20/20, benchmark Brier, test niezależny",
       "threshold_pct": 0.5,
       "n_train": 6788,
-      "n_validation": 2405,
-      "n_test": 2449,
+      "n_validation": 2412,
+      "n_test": 2450,
       "selected_model": "regime",
       "validation": {
-        "brier": 0.49167,
-        "accuracy_pct": 66.49,
-        "logloss": 0.85555
+        "brier": 0.49198,
+        "accuracy_pct": 66.46,
+        "logloss": 0.85598
       },
       "validation_baseline": {
-        "brier": 0.50266,
-        "accuracy_pct": 66.49,
-        "logloss": 0.87125
+        "brier": 0.50296,
+        "accuracy_pct": 66.46,
+        "logloss": 0.87167
       },
       "test": {
-        "brier": 0.56319,
-        "accuracy_pct": 60.43,
-        "logloss": 0.95672
+        "brier": 0.56376,
+        "accuracy_pct": 60.37,
+        "logloss": 0.95752
       },
       "test_baseline": {
-        "brier": 0.56747,
-        "accuracy_pct": 60.43,
-        "logloss": 0.96175
+        "brier": 0.56816,
+        "accuracy_pct": 60.37,
+        "logloss": 0.96269
       },
       "validation_models": {
         "momentum": {
-          "brier": 0.49548,
-          "accuracy_pct": 66.49,
-          "logloss": 0.86004
+          "brier": 0.4957,
+          "accuracy_pct": 66.46,
+          "logloss": 0.86032
         },
         "relative": {
-          "brier": 0.49472,
-          "accuracy_pct": 66.49,
-          "logloss": 0.85892
+          "brier": 0.49497,
+          "accuracy_pct": 66.46,
+          "logloss": 0.85927
         },
         "regime": {
-          "brier": 0.49167,
-          "accuracy_pct": 66.49,
-          "logloss": 0.85555
+          "brier": 0.49198,
+          "accuracy_pct": 66.46,
+          "logloss": 0.85598
         }
       },
       "return_interval_pct": [
         -0.76,
         0.75
       ],
-      "test_interval_coverage_pct": 76.56,
+      "test_interval_coverage_pct": 76.49,
       "interval_note": "Zakres oparty na treningu i dostrojony na walidacji; pokrycie ocenione na teście, nie jest gwarancją",
       "price_interval_pln_reference": [
-        714.7,
-        725.54
+        688.83,
+        699.28
       ],
       "model_estimates_pct": {
-        "SPADEK": 18.1,
-        "STABILIZACJA": 62.5,
-        "WZROST": 19.3
+        "SPADEK": 23.8,
+        "STABILIZACJA": 49.5,
+        "WZROST": 26.8
       },
       "estimated_direction": "STABILIZACJA",
       "probabilities_calibrated": false,
@@ -114,14 +114,14 @@
         "logloss": 0.88897
       },
       "test": {
-        "brier": 0.55586,
-        "accuracy_pct": 61.76,
-        "logloss": 0.94966
+        "brier": 0.59382,
+        "accuracy_pct": 57.84,
+        "logloss": 1.00867
       },
       "test_baseline": {
-        "brier": 0.54671,
-        "accuracy_pct": 61.76,
-        "logloss": 0.93159
+        "brier": 0.58398,
+        "accuracy_pct": 57.84,
+        "logloss": 0.98291
       },
       "validation_models": {
         "momentum": {
@@ -144,16 +144,16 @@
         -4.34,
         4.23
       ],
-      "test_interval_coverage_pct": 80.39,
+      "test_interval_coverage_pct": 78.43,
       "interval_note": "Zakres oparty na treningu i dostrojony na walidacji; pokrycie ocenione na teście, nie jest gwarancją",
       "price_interval_pln_reference": [
-        688.92,
-        750.63
+        663.99,
+        723.47
       ],
       "model_estimates_pct": {
-        "SPADEK": 18.1,
-        "STABILIZACJA": 60.7,
-        "WZROST": 21.2
+        "SPADEK": 20.5,
+        "STABILIZACJA": 61.8,
+        "WZROST": 17.7
       },
       "estimated_direction": "STABILIZACJA",
       "probabilities_calibrated": false,
@@ -186,62 +186,64 @@
     "source": "NBP table A"
   },
   "bch": {
-    "last_closed_candle_utc": "2026-12-04T22:00:00+00:00",
-    "usd": 174.9,
-    "volume_bch_1h": 4089.73678369,
-    "rsi14": 15.26740364505531,
-    "ema20": 195.38678561014194,
-    "ema50": 201.07801672116824,
-    "atr14_usd": 4.860714285714287,
-    "macd_approx_usd": -4.5531693214101665,
-    "hourly_volatility_pct": 1.064,
-    "pln_reference": 720.15,
-    "bch_btc": 0.003806794202615914
+    "last_closed_candle_utc": "2026-12-05T06:00:00+00:00",
+    "usd": 168.57,
+    "volume_bch_1h": 945.71595709,
+    "rsi14": 15.700245700245716,
+    "ema20": 180.88069307306478,
+    "ema50": 192.31121591057237,
+    "atr14_usd": 6.470000000000003,
+    "macd_approx_usd": -8.940564371468525,
+    "hourly_volatility_pct": 1.104,
+    "pln_reference": 694.09,
+    "bch_btc": 0.003756307307251097
   },
   "technical_pro": {
-    "ema20_usd": 195.3868,
-    "ema50_usd": 201.078,
-    "ema200_usd": 206.5144,
-    "macd_usd": -4.55317,
-    "macd_signal_usd": -2.9799,
-    "macd_histogram_usd": -1.57327,
-    "volume_1h_bch": 4089.737,
-    "volume_24h_bch": 17768.538,
-    "volume_24h_vs_previous_24h_pct": -11.89,
-    "return_24h_pct": -16.81,
-    "return_7d_pct": -15.35,
+    "ema20_usd": 180.8807,
+    "ema50_usd": 192.3112,
+    "ema200_usd": 203.6361,
+    "macd_usd": -8.94056,
+    "macd_signal_usd": -7.65843,
+    "macd_histogram_usd": -1.28214,
+    "volume_1h_bch": 945.716,
+    "volume_24h_bch": 28033.687,
+    "volume_24h_vs_previous_24h_pct": 28.09,
+    "return_24h_pct": -16.62,
+    "return_7d_pct": -18.86,
     "trend_ema": "SPADEK",
-    "supports_pln": [],
+    "supports_pln": [
+      661.19
+    ],
     "resistances_pln": [
+      712.08,
       781.25,
-      795.5,
-      801.88
+      795.5
     ],
     "levels_method": "Potwierdzone lokalne ekstrema 5 świec 1h, 30 dni; bez oceny siły poziomów"
   },
   "model_status": "Model badawczy; ocena poza próbą, bez potwierdzonej kalibracji; brak rekomendacji inwestycyjnej",
   "data_quality": {
-    "bch_last_candle_utc": "2026-12-04T22:00:00+00:00",
+    "bch_last_candle_utc": "2026-12-05T06:00:00+00:00",
     "bch_age_hours": 1.0,
     "bch_candle_gaps_1h": 10,
     "btc_candle_gaps_1h": 10,
     "fx_effective_date": "2026-12-04"
   },
   "orderbook": {
-    "retrieved_utc": "2026-12-04T23:00:10.769970+00:00",
-    "best_bid_usd": 175.17,
-    "best_ask_usd": 175.36,
-    "spread_pct": 0.1084,
-    "depth_bid_bch_within_1pct": 1009.915,
-    "depth_ask_bch_within_1pct": 678.653,
-    "imbalance_pct": 19.62,
+    "retrieved_utc": "2026-12-05T07:00:07.951574+00:00",
+    "best_bid_usd": 168.48,
+    "best_ask_usd": 168.64,
+    "spread_pct": 0.0949,
+    "depth_bid_bch_within_1pct": 1427.124,
+    "depth_ask_bch_within_1pct": 746.584,
+    "imbalance_pct": 31.31,
     "note": "Migawka zleceń, nie potwierdza transakcji ani przyszłego kierunku"
   },
   "market_context": {
-    "retrieved_utc": "2026-12-04T23:00:15.318212+00:00",
-    "btc_dominance_pct": 53.95,
-    "total_market_cap_usd": 1649748170261,
-    "total_volume_24h_usd": 156483488361
+    "retrieved_utc": "2026-12-05T07:00:18.916456+00:00",
+    "btc_dominance_pct": 53.49,
+    "total_market_cap_usd": 1692388164461,
+    "total_volume_24h_usd": 222727747161
   },
   "unavailable_data": [
     "Likwidacje i open interest BCH: brak zweryfikowanego źródła w tej wersji",
@@ -258,8 +260,8 @@
       "probability_train_pct": 68.5,
       "test_accuracy_pct": 60.4,
       "test_majority_baseline_pct": 60.4,
-      "n_train": 9796,
-      "n_test": 2449,
+      "n_train": 9803,
+      "n_test": 2450,
       "threshold_pct": 0.5,
       "reason": "Częstości historyczne nie są skalibrowaną prognozą; wymagany model lepszy od benchmarku."
     },
@@ -267,10 +269,10 @@
       "status": "BAZA_HISTORYCZNA_BEZ_PRZEWAGI",
       "direction": "STABILIZACJA",
       "probability_train_pct": 64.9,
-      "test_accuracy_pct": 60.1,
-      "test_majority_baseline_pct": 60.1,
-      "n_train": 9773,
-      "n_test": 2426,
+      "test_accuracy_pct": 60.0,
+      "test_majority_baseline_pct": 60.0,
+      "n_train": 9780,
+      "n_test": 2427,
       "threshold_pct": 2.5,
       "reason": "Częstości historyczne nie są skalibrowaną prognozą; wymagany model lepszy od benchmarku."
     },
@@ -280,8 +282,8 @@
       "probability_train_pct": 62.6,
       "test_accuracy_pct": 48.3,
       "test_majority_baseline_pct": 48.3,
-      "n_train": 9629,
-      "n_test": 2282,
+      "n_train": 9636,
+      "n_test": 2283,
       "threshold_pct": 7.0,
       "reason": "Częstości historyczne nie są skalibrowaną prognozą; wymagany model lepszy od benchmarku."
     },
@@ -290,30 +292,30 @@
       "direction": "STABILIZACJA",
       "probability_train_pct": 71.2,
       "test_accuracy_pct": 28.6,
-      "test_majority_baseline_pct": 41.0,
-      "n_train": 9077,
-      "n_test": 1730,
+      "test_majority_baseline_pct": 41.4,
+      "n_train": 9084,
+      "n_test": 1731,
       "threshold_pct": 15.0,
       "reason": "Częstości historyczne nie są skalibrowaną prognozą; wymagany model lepszy od benchmarku."
     }
   },
   "freshness": {
-    "bch_age_hours": 1.0,
+    "bch_age_hours": 1.01,
     "stale": false
   },
   "price_reference": {
-    "last_closed_coinbase_usd": 174.9,
-    "last_closed_coinbase_utc": "2026-12-04T22:00:00+00:00",
-    "last_closed_coinbase_pln_nbp_reference": 720.15,
-    "kraken_spot_usd": 175.11,
-    "kraken_spot_retrieved_utc": "2026-12-04T23:00:10.668534+00:00",
-    "kraken_spot_pln_nbp_reference": 721.02,
+    "last_closed_coinbase_usd": 168.57,
+    "last_closed_coinbase_utc": "2026-12-05T06:00:00+00:00",
+    "last_closed_coinbase_pln_nbp_reference": 694.09,
+    "kraken_spot_usd": 168.59,
+    "kraken_spot_retrieved_utc": "2026-12-05T07:00:07.719188+00:00",
+    "kraken_spot_pln_nbp_reference": 694.17,
     "usdpln_nbp_reference": 4.1175,
     "usdpln_effective_date": "2026-12-04",
     "warning": "NBP to kurs referencyjny z dnia publikacji, nie bieżący kurs FX ani cena wykonania transakcji"
   },
   "cross_exchange": {
-    "kraken_vs_coinbase_close_pct": 0.12,
+    "kraken_vs_coinbase_close_pct": 0.01,
     "large_discrepancy": false
   },
   "action": "BRAK SYGNALU TRANSAKCYJNEGO"
